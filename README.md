@@ -39,7 +39,7 @@ synkroniserede lager (Google/Microsoft). TV MIDTVEST har ikke adgang til dem.
 
 ## Kontakt
 
-Spørgsmål om udvidelsen eller denne politik: TV MIDTVEST, it@tvmidtvest.dk
+Spørgsmål om udvidelsen eller denne politik: TV MIDTVEST, maor@tvmidtvest.dk
 
 ---
 
@@ -63,4 +63,4 @@ extension's own mobile viewer. It adjusts cookie settings for listed domains so
 your cookie-consent choice is remembered across mobile and desktop view; it
 does not read or transmit cookies. Scripts are injected only on listed domains.
 
-Contact: TV MIDTVEST, it@tvmidtvest.dk
+Contact: TV MIDTVEST, maor@tvmidtvest.dk
